@@ -4,7 +4,7 @@
 ---
 
 🌟 **About Me**
-- 🚀 Currently working as a **Backend Developer** at **Calypsion Innovations LLP** – building scalable APIs and powering startup growth from the inside out.
+- 🚀 Worked as a **Backend Developer** at **Calypsion Innovations LLP** – built scalable APIs and powering startup growth from the inside out.
 - 🔧 My tech stack revolves around **Python** and **Flask** – I love crafting clean backend architectures that make applications truly tick.
 - 🧠 Passionate about how systems are built under the hood – from request routing to database design, I dig deep into every layer.
 - 🌱 Always exploring new backend paradigms and optimizations – because great products are built on great foundations.
